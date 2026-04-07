@@ -1,0 +1,4 @@
+pyvips
+flask
+flask-cors
+werkzeug
