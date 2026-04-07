@@ -1,4 +1,4 @@
-# visuMed — Servidor de láminas histológicas
+# Servidor de láminas histológicas
 
 API REST que recibe archivos de microscopía (`.svs`, `.tif`, `.ndpi`, etc.), los convierte al formato **Deep Zoom** y los sirve para visualización con [OpenSeadragon](https://openseadragon.github.io/).
 
