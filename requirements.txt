@@ -2,3 +2,4 @@ pyvips
 flask
 flask-cors
 werkzeug
+gunicorn

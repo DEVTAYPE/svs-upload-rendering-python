@@ -1,0 +1,29 @@
+# Archivos grandes que no deben ir al contexto de Docker
+*.svs
+*.tif
+*.tiff
+*.ndpi
+*.scn
+*.mrxs
+
+# Carpetas generadas en tiempo de ejecución
+uploads/
+output/
+output_demo/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Misceláneos
+.git/
+.gitignore
+*.md
